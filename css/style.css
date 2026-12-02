@@ -20,6 +20,7 @@
 --text-font-size: 1rem;
 
 --display-font-family: "cofo-sans-mono-variable", sans-serif;
+--font-title: "carboncito-1", sans-serif;
 --display-font-weight: 100;
 --display-font-style: normal;
 --display-font-size: 3.3rem;
@@ -252,7 +253,7 @@ body {
 .site-nav a {
   color: var(--text-color);
   font-family: var(--display-font-family);
-  font-weight: var(--display-font-weight);
+  font-weight: 700;
   font-size: clamp(1rem, 2vw, 1.5rem);
   text-transform: uppercase;
   text-decoration: none;
