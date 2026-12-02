@@ -14,6 +14,78 @@
   text-transform: uppercase;
 }
 
+.sources-intro {
+  max-width: var(--text-max-width);
+  margin: 0 0 2rem;
+  color: var(--accent-color);
+  line-height: 1.5;
+}
+
+.sources-main a {
+  color: var(--text-color);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.sources-main a:hover,
+.sources-main a:focus-visible {
+  color: var(--accent-color);
+  outline: none;
+}
+
+.sources-count {
+  color: var(--accent-color);
+  font-size: 0.6em;
+  vertical-align: super;
+}
+
+/* Índice de grupos */
+.sources-index ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin: 0 0 3rem;
+  padding: 0;
+  list-style: none;
+  text-transform: uppercase;
+}
+
+.sources-index a {
+  text-decoration: none;
+}
+
+.sources-index a:hover,
+.sources-index a:focus-visible {
+  text-decoration: underline;
+}
+
+/* Grupos */
+.sources-group {
+  margin: 0 0 3.5rem;
+  scroll-margin-top: 1rem;
+}
+
+.sources-group-header {
+  margin: 0 0 1rem;
+}
+
+.sources-group h2 {
+  display: inline;
+  margin: 0;
+  font-family: var(--display-font-family);
+  font-size: clamp(1.3rem, 2.6vw, 2rem);
+  font-weight: var(--display-font-weight);
+  line-height: 1.1;
+  color: var(--text-color);
+  text-transform: uppercase;
+}
+
+.sources-techs {
+  margin: 0.4rem 0 0;
+  color: var(--accent-color);
+  font-size: 0.85rem;
+}
+
 .sources-list {
   margin: 0;
   padding: 0;
@@ -29,16 +101,75 @@
   overflow-wrap: anywhere;
 }
 
-.sources-list a {
+.source-ref {
+  margin: 0;
+}
+
+/* Etiquetas: tipo de voz, idioma y grupos relacionados */
+.source-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.6rem;
+  margin: 0.6rem 0 0;
+  font-size: 0.75rem;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.source-tag {
+  padding: 0.2em 0.5em;
+  border: 1px solid currentColor;
+  color: var(--accent-color);
+}
+
+.source-tag--periodismo,
+.source-tag--sociedad-civil,
+.source-tag--academia,
+.source-tag--documento,
+.source-tag--referencia {
   color: var(--text-color);
-  text-decoration-thickness: 1px;
+}
+
+.source-tag--lang {
+  border-style: dashed;
+}
+
+.source-also {
+  color: var(--accent-color);
+}
+
+/* Índice APA completo, plegado */
+.sources-apa summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.sources-apa summary::-webkit-details-marker {
+  display: none;
+}
+
+.sources-apa summary::before {
+  content: "+ ";
+  color: var(--text-color);
+}
+
+.sources-apa details[open] summary::before {
+  content: "− ";
+}
+
+.sources-apa summary:hover h2,
+.sources-apa summary:focus-visible h2 {
+  text-decoration: underline;
   text-underline-offset: 0.2em;
 }
 
-.sources-list a:hover,
-.sources-list a:focus-visible {
-  color: var(--accent-color);
+.sources-apa summary:focus-visible {
   outline: none;
+}
+
+.sources-apa .sources-techs {
+  margin-bottom: 1rem;
 }
 
 @media (max-width: 600px) {

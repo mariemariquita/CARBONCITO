@@ -123,6 +123,8 @@ Agrupa las fuentes según **quién produce la información**. Dentro de cada gru
 4. **Enlace en ambos sentidos con las cards de Tecnologías:** cada card termina con sus fuentes y cada fuente lleva a su tecnología.
 5. **Conservar la lista APA alfabética completa** como "Índice completo / Cómo citar" al final de la página o detrás de un selector. Es la norma académica y no hay que perderla.
 
+> **Estado (2026-12-01):** puntos 1, 2, 3 y 5 implementados en `fuentes.html`. Las fuentes que cubren varios temas aparecen en cada grupo relevante con la etiqueta "También en", por eso hay 60 entradas para 53 fuentes. Falta el punto 4 (enlazar las cards de Tecnologías con sus fuentes).
+
 **Por qué:** el sitio se presenta como una herramienta para que el conocimiento sea "del conocimiento general" y para demostrar cómo opera ICE. Una demostración necesita que cada afirmación se pueda verificar en su propio contexto. El orden alfabético por autor no lo permite, y el orden por tecnología sí.
 
 ---
