@@ -5,12 +5,12 @@
 --accent-color: #f0f0f0;
 
 --text-font-family: "cofo-sans-mono-variable", sans-serif;
---text-font-weight: 550;
+--text-font-weight: 100;
 --text-font-style: normal;
 --text-font-size: 1rem;
 
 --display-font-family: "cofo-sans-mono-variable", sans-serif;
---display-font-weight: 700;
+--display-font-weight: 100;
 --display-font-style: normal;
 --display-font-size: 3.3rem;
 
@@ -23,6 +23,22 @@
 
 * {
   box-sizing: border-box;
+}
+
+/* Peso por defecto: 100 en todo el sitio (incluye encabezados y controles) */
+h1, h2, h3, h4, h5, h6, th, button, input, select, textarea {
+  font-weight: inherit;
+}
+
+/* Negritas: peso explícito 550 */
+strong,
+b {
+  font-weight: 550;
+}
+
+em,
+i {
+  font-style: italic;
 }
 
 [hidden] {
