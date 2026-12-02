@@ -1,0 +1,49 @@
+.sources-main {
+  width: min(74rem, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 4rem;
+}
+
+.sources-main h1 {
+  margin: 0 0 2rem;
+  font-family: var(--display-font-family);
+  font-size: clamp(2.2rem, 6vw, 5rem);
+  font-weight: var(--display-font-weight);
+  line-height: 0.95;
+  color: var(--text-color);
+  text-transform: uppercase;
+}
+
+.sources-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--text-color);
+}
+
+.sources-list li {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--text-color);
+  font-size: clamp(0.9rem, 1.2vw, 1.1rem);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.sources-list a {
+  color: var(--text-color);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.sources-list a:hover,
+.sources-list a:focus-visible {
+  color: var(--accent-color);
+  outline: none;
+}
+
+@media (max-width: 600px) {
+  .sources-main {
+    width: calc(100% - 1.5rem);
+    padding-top: 1rem;
+  }
+}

@@ -89,7 +89,7 @@
   margin: 0;
   padding: 0;
   font-family: var(--display-font-family);
-  font-size: 3rem;
+  font-size: 2.5rem;
   font-weight: var(--display-font-weight);
 }
 
@@ -105,7 +105,11 @@
   line-height: 3em;
 }
 
-.case-metadata li {display: list-item;font-size: 1.5rem;margin: .15em 0;}
+.case-metadata li {
+  display: list-item;
+  font-size: 1rem;
+  margin: .05em 0;
+}
 
 .case-metadata strong {
   color: var(--text-color);
@@ -115,9 +119,13 @@
 .case-details p {
   margin: 0;
   color: var(--accent-color);
-  font-size: 1.5rem;
+  font-size: 1rem;
   line-height: 1.5em;
   padding: 0;
+}
+
+.case-details p + p {
+  margin-top: 1em;
 }
 
 .case-toggle:focus-visible {
