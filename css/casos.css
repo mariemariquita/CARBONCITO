@@ -68,6 +68,7 @@
   font-size: clamp(0.65rem, 1.1vw, 0.95rem);
   opacity: 0;
   transition: opacity 200ms ease;
+  font-family: var(--font-card-title);
 }
 
 .case-toggle:hover .case-name,
