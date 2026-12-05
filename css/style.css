@@ -222,11 +222,11 @@ body {
 
 .intro-cta:hover,
 .intro-cta:focus-visible {
-  color: var(--cta-hover-color);
+  color: var(--text-color);
 }
 
 .intro-cta:focus-visible {
-  outline: 1px dashed var(--cta-hover-color);
+  outline: 1px dashed var(--text-color);
   outline-offset: 0.4rem;
 }
 
