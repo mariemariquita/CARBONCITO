@@ -37,8 +37,18 @@
 }
 
 /* Peso por defecto: 100 en todo el sitio (incluye encabezados y controles) */
-h1, h2, h3, h4, h5, h6, th, button, input, select, textarea {
+h3, h4, h5, h6, th, button, input, select, textarea {
   font-weight: inherit;
+}
+
+
+h1 {
+  font-weight: 700;
+}
+
+
+h2 {
+  font-weight: 700;
 }
 
 /* Negritas: peso explícito 550 */

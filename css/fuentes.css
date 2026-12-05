@@ -7,8 +7,8 @@
 .sources-main h1 {
   margin: 0 0 2rem;
   font-family: var(--display-font-family);
-  font-size: clamp(2.2rem, 6vw, 5rem);
-  font-weight: var(--display-font-weight);
+  font-size: 3.5em;
+  font-weight: 700;
   line-height: 0.95;
   color: var(--text-color);
   text-transform: uppercase;
@@ -74,7 +74,7 @@
   margin: 0;
   font-family: var(--display-font-family);
   font-size: clamp(1.3rem, 2.6vw, 2rem);
-  font-weight: var(--display-font-weight);
+  font-weight: 700;
   line-height: 1.1;
   color: var(--text-color);
   text-transform: uppercase;

@@ -40,6 +40,14 @@
   opacity: 0;
 }
 
+.mitad .descripcion p {
+  margin: 0;
+}
+
+.mitad .descripcion p + p {
+  margin-top: 1.25em;
+}
+
 .mitad:hover,
 .mitad:focus-visible {
   background: var(--text-color);

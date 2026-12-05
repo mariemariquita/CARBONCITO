@@ -38,11 +38,17 @@ html, body {
   line-height: 1.2;
   opacity: 1;
   overflow-wrap: anywhere;
+  transition: color 200ms ease;
 }
 
 .technology-item .case-toggle:hover,
 .technology-item .case-toggle:focus-visible {
   color: var(--accent-color);
+}
+
+.technology-item .case-toggle:hover .case-name,
+.technology-item .case-toggle:focus-visible .case-name {
+  color: #fff;
 }
 
 .technology-item .case-details {
