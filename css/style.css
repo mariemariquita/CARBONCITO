@@ -175,6 +175,13 @@ body {
   width: 100%;
 }
 
+.intro-copy h2 {
+  margin: 0 0 1.4em;
+  color: #fff;
+  font-size: clamp(1.25rem, 3vw, 2rem);
+  line-height: 1.1;
+}
+
 /* Mismo interlineado que las filas del sketch (1.2 × fuente + 0.2rem) */
 .intro-copy p {
   margin: 0 0 1.4em;
@@ -276,6 +283,11 @@ body {
 .site-nav a:active,
 .site-nav a[aria-current="page"] {
   text-decoration-line: underline;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  color: #fff;
 }
 
 .site-nav a:focus-visible {
